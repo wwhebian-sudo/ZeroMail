@@ -67,3 +67,10 @@ All package files are installed under `/opt/zeromail/`. User configuration and c
 ## License
 
 MIT License © 2026 [wwhebian-sudo](https://github.com/wwhebian-sudo)
+
+---
+
+## More CardputerZero Apps by Hebian / 更多作品
+
+- [ZeroXiaoZhi](https://github.com/wwhebian-sudo/ZeroXiaoZhi) · [ZeroStock](https://github.com/wwhebian-sudo/ZeroStock) · [ZeroCal](https://github.com/wwhebian-sudo/ZeroCal) · [ZeroNet](https://github.com/wwhebian-sudo/ZeroNet) · [ZeroConsole](https://github.com/wwhebian-sudo/ZeroConsole) · [ZeroReview](https://github.com/wwhebian-sudo/ZeroReview)
+- Full index / 全部项目索引：https://github.com/wwhebian-sudo
