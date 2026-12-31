@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=ZeroMail
+Name[zh_CN]=邮零
+Comment=Bilingual pocket IMAP/SMTP email client with OTP badge, multi-account & AI summary
+Comment[zh_CN]=中英双语口袋邮箱（多账号、验证码高亮、快捷回复、网页配对、AI摘要）
+Exec=/opt/zeromail/run.sh
+Terminal=false
+Icon=share/images/zeromail.png
+Type=Application
+Categories=Network;Email;
+StartupNotify=false
